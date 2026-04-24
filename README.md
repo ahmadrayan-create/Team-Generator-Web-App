@@ -1,2 +1,23 @@
-# Team-Generator-Web-App
-A simple web application built for FSWD Lab 10. This app allows users to enter the number of teams and player names, then automatically divides the players into teams. It supports both random and sequential generation, validates inputs, and displays results in a styled UI with team cards.
+# Team Generator Web App
+
+This is my Lab 10 project for Full Stack Web Development.  
+It’s a simple web app that takes the number of teams and player names, then splits them into teams.  
+You can choose **Random** or **Sequential** generation, and the app shows the teams in card style.  
+I also added a small extra feature: a reset button to clear inputs and outputs.
+
+---
+
+## 📖 Description
+- Enter number of teams and player names (comma separated).
+- Choose generation type (Random or Sequential).
+- Generate teams with balanced distribution.
+- Input validation:
+  - Team count must be valid.
+  - Player names must contain alphabets (no pure numbers or special characters).
+  - Team count cannot exceed number of players.
+- Extra feature: Reset button.
+- UI enhancements: cards, colors, borders.
+
+---
+
+## 🛠️ Project Structure
